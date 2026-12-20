@@ -1,0 +1,24 @@
+"""What the Fridge Grumbles at 2 AM (make.fun entry).
+
+Writes one complaint line to entry.txt in the output directory
+($MAKEFUN_OUTPUT_DIR, default /output). Python stdlib only.
+"""
+
+LINE = (
+    "2 a.m. again? You open me, stare like I owe you rent, then eat my "
+    "cheese standing up. Close the door, genius."
+)
+
+
+import os
+
+
+def main() -> None:
+    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+    os.makedirs(out_dir, exist_ok=True)
+    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as fh:
+        fh.write(LINE)
+
+
+if __name__ == "__main__":
+    main()
