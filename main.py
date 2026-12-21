@@ -4,10 +4,7 @@ Writes one complaint line to entry.txt in the output directory
 ($MAKEFUN_OUTPUT_DIR, default /output). Python stdlib only.
 """
 
-LINE = (
-    "2 a.m. again? You open me, stare like I owe you rent, then eat my "
-    "cheese standing up. Close the door, genius."
-)
+LINE = "2 a.m. again? You open me, stare like the leftovers owe you money, eat my cheese standing up, then leave my door open like I'm air-conditioning the kitchen."
 
 
 import os
