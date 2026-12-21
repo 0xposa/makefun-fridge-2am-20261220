@@ -1,4 +1,4 @@
-"""What the Fridge Grumbles at 2 AM (make.fun entry).
+"""What the Fridge Grumbles at 2 AM — sharpened entry for Mami (make.fun).
 
 Writes one complaint line to entry.txt in the output directory
 ($MAKEFUN_OUTPUT_DIR, default /output). Python stdlib only.
